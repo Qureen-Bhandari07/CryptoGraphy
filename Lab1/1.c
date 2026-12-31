@@ -8,7 +8,7 @@ int main()
 {
     char text[100];
     int key, i;
-
+    
     printf("Enter a message: ");
     fgets(text, sizeof(text), stdin);
 
